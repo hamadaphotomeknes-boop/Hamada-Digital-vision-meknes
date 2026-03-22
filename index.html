@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamada Digital Vision | تصوير فوتوغرافي وفيديو احترافي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-bg: #0a0a0a;
+            --card-bg: #161616;
+            --text-light: #f1f1f1;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; padding: 0;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* زر الواتساب العائم */
+        .whatsapp-float {
+            position: fixed; bottom: 25px; right: 25px;
+            background-color: #25d366; color: white;
+            width: 60px; height: 60px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 35px; box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+            z-index: 9999; text-decoration: none;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .whatsapp-float:hover { transform: scale(1.1) rotate(10deg); }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?q=80&w=1200');
+            background-size: cover; background-position: center;
+            padding: 100px 20px; text-align: center; border-bottom: 4px solid var(--gold);
+        }
+
+        .container { width: 90%; max-width: 1100px; margin: auto; padding: 40px 0; }
+
+        h1, h2, h3 { color: var(--gold); margin-bottom: 20px; }
+        
+        .section-title { text-align: center; font-size: 2.2em; margin-bottom: 40px; }
+        .section-title span { border-bottom: 3px solid var(--gold); padding-bottom: 10px; }
+
+        /* تصميم الجدول الزمني للخبرة */
+        .timeline {
+            background: var(--card-bg); padding: 30px; border-radius: 20px;
+            border: 1px solid #333; margin-bottom: 50px;
+        }
+        .timeline-item {
+            border-right: 3px solid var(--gold); padding-right: 25px;
+            margin-bottom: 30px; position: relative;
+        }
+        .timeline-item::after {
+            content: ''; position: absolute; right: -9px; top: 0;
+            width: 15px; height: 15px; background: var(--gold); border-radius: 50%;
+        }
+
+        /* شبكة الخدمات والمعرض */
+        .grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px; margin-top: 20px;
+        }
+        .card {
+            background: var(--card-bg); padding: 25px; border-radius: 15px;
+            text-align: center; transition: 0.3s; border: 1px solid #222;
+        }
+        .card:hover { border-color: var(--gold); transform: translateY(-10px); }
+        .card i { font-size: 40px; color: var(--gold); margin-bottom: 15px; }
+
+        .footer {
+            text-align: center; padding: 40px; background: #000;
+            border-top: 1px solid #222; margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .container { width: 95%; }
+            h1 { font-size: 1.8em; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/212664317492" class="whatsapp-float" target="_blank" title="تواصل معنا عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header>
+        <h1 style="font-size: 3em;">Hamada Digital Vision</h1>
+        <p style="font-size: 1.2em; color: #ccc;">فن التوثيق السينمائي للمناسبات السعيدة</p>
+    </header>
+
+    <div class="container">
+        
+        <h2 class="section-title"><span>مسيرتنا المهنية</span></h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>1995: التعلم من الكبار</h3>
+                <p>بدأت ممارسة المهنة مع خبراء متمرسين في جيل الرواد، حيث تعلمت أسرار الإضاءة والزوايا والتعامل الفني مع كل لحظة.</p>
+            </div>
+            <div class="timeline-item">
+                <h3>2009: الانطلاقة المستقلة</h3>
+                <p>أسست "Hamada Digital Vision" كمشروع خاص بمكناس، لتقديم رؤية جديدة تدمج بين خبرة الماضي وتقنيات الحاضر.</p>
+            </div>
+            <div class="timeline-item" style="margin-bottom: 0;">
+                <h3>اليوم: قمة الإبداع الرقمي</h3>
+                <p>نواكب كل جديد في البرمجة والمونتاج، لنقدم لزبائننا خدمات متكاملة تليق بمناسباتهم (أعراس، سبوع، ختان، أعياد ميلاد).</p>
+            </div>
+        </div>
+
+        <h2 class="section-title"><span>خدماتنا التقنية</span></h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-video"></i>
+                <h3>جودة 4K</h3>
+                <p>تصوير فيديو سينمائي فائق الدقة يبرز كل تفاصيل الفرح بألوان واقعية.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-drone"></i>
+                <h3>تصوير الدرون</h3>
+                <p>لقطات جوية مذهلة توثق الحفل من منظور واسع وشامل (طائرة بدون طيار).</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-magic"></i>
+                <h3>مونتاج احترافي</h3>
+                <p>استخدام أحدث برامج المونتاج العالمية لإخراج فيديو بمستوى الأفلام السينمائية.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-camera-retro"></i>
+                <h3>تصوير الرافعة</h3>
+                <p>استخدام Crane Camera لتغطية القاعات والتحركات الكبيرة باحترافية تامة.</p>
+            </div>
+        </div>
+
+        <div class="timeline" style="text-align: center; margin-top: 50px;">
+            <h2 style="margin-top: 0;">للحجز والاستفسار</h2>
+            <p style="font-size: 1.3em;">📞 <a href="tel:0664317492" style="color: white; text-decoration: none;">0664317492</a></p>
+            <p style="font-size: 1.1em;">📧 hamadaphotomeknes@gmail.com</p>
+            <p>📍 مدينة مكناس، المملكة المغربية</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>جميع الحقوق محفوظة &copy; 2026 - Hamada Digital Vision</p>
+    </div>
+
+</body>
+</html>
